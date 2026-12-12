@@ -34,7 +34,7 @@ So kann der Verein die Rechnung direkt selbst bezahlen. Das erleichtert die Bear
 
 Bis **250 € brutto** reicht bei üblichen Einkäufen vor Ort ein vollständiger Kassenbon. **Pfand zählt mit**, zum Beispiel ergeben 235 € für Getränke und 25 € Pfand zusammen 260 €.
 
-- **Größere Einkäufe planen.** Kauft Getränke, Snacks und Veranstaltungsbedarf über 250 € möglichst im Großhandel (z.B. Metro, Selgros) mit der Vereins-Kundenkarte. Bei den dafür eingerichteten Vereinskonten geht die E-Rechnung direkt an die Buchhaltung. Bewahrt den Papierbon zur Kontrolle auf.
+- **Größere Einkäufe planen.** Kauft Getränke, Snacks und Veranstaltungsbedarf über 250 € möglichst im Großhandel (z. B. Metro, Selgros) mit der Vereins-Kundenkarte. Bei den dafür eingerichteten Vereinskonten geht die E-Rechnung direkt an die Buchhaltung. Bewahrt den Papierbon zur Kontrolle auf.
 - **Über 250 € an der Kasse.** Fragt vor dem Bezahlen an der Marktinfo nach einer E-Rechnung an den Verein oder nehmt Artikel aus dem Einkauf. Teilt einen einzelnen Einkauf nicht künstlich auf mehrere Bons auf. Solch ein Vorgehen kann bei der Prüfung durch das Finanzamt festgestellt und beanstandet werden.
 - **Schon bezahlt?** Reicht den Originalbon zeitnah nach den [Vorgaben für Papierbelege](/ausgaben/belege_einreichen/#papierbelege) ein und klärt mit der Buchhaltung, ob ihr eine E-Rechnung nachfordern müsst.
 
