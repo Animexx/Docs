@@ -40,6 +40,10 @@ export default defineConfig({
           label: "Satzung & Ordnungen",
           items: [{ autogenerate: { directory: "governance" } }],
         },
+        {
+          label: "Ausgaben",
+          items: [{ autogenerate: { directory: "ausgaben" } }],
+        },
       ],
     }),
   ],
