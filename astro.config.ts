@@ -23,7 +23,7 @@ export default defineConfig({
       },
       lastUpdated: true,
       editLink: {
-        baseUrl: "https://github.com/Animexx/docs/edit/main/",
+        baseUrl: "https://github.com/Animexx/docs/blob/main/",
       },
       customCss: [
         "@fontsource-variable/source-sans-3/index.css",
